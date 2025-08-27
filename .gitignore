@@ -1,0 +1,25 @@
+# Ignore compiled class files
+*.class
+
+# Ignore log files
+*.log
+
+# BlueJ, NetBeans, and VSCode files
+*.ctxt
+.nbproject/
+.vscode/
+
+# Ignore package folders
+bin/
+out/
+build/
+target/
+
+# Ignore temporary files
+*.tmp
+*.swp
+*~
+
+# Mac & Windows OS files
+.DS_Store
+Thumbs.db
